@@ -1,0 +1,40 @@
+# Arquivos e pastas gerados pelo R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Arquivos de projeto RStudio
+*.Rproj
+
+# Cache e arquivos temporários do R Markdown
+*_cache/
+cache/
+*_files/
+*.utf8.md
+*.knit.md
+
+# Arquivos de saída gerados pelo knit
+*.html
+*.pdf
+*.docx
+
+# Arquivos temporários comuns
+*.log
+*.aux
+*.out
+*.toc
+
+# Diretórios de backup
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Diretórios de editor
+.vscode/
+.idea/
